@@ -1,0 +1,48 @@
+# ======================
+# Maven / Java
+# ======================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# OS Files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# IDEs
+# ======================
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse / STS
+.project
+.classpath
+.settings/
+.springBeans
+.sts4-cache/
+
+# ======================
+# Build
+# ======================
+build/
+
+# ======================
+# Node (if frontend grows later)
+# ======================
+node_modules/
+
+# ======================
+# Env files
+# ======================
+.env
